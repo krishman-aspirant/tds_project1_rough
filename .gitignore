@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Environment
+.env
+app.env
+
+# IDE
+.idea/
+.vscode/
+
+# Other
+*.log
+*.pot
+*.potc
+*.swp
+*.swo
+*~
+.DS_Store
